@@ -27,7 +27,7 @@
 Посилання на опубліковану сторінку:
 
 ```text
-https://biletskakhristina.github.io/acoustic-watch/
+https://github.com/BiletskaKhristina/acoustic-watch
 ```
 
 Скріншот результату:
